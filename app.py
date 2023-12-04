@@ -223,4 +223,4 @@ with gr.Blocks() as demo:
         chat_interface_batch.render()
        
 if __name__ == "__main__":
-    demo.queue(max_size=10).launch(server_name="0.0.0.0", server_port=7860, debug=True, share=True)
+    demo.queue(max_size=10).launch(server_name="0.0.0.0", server_port=7861, debug=True, share=True)
